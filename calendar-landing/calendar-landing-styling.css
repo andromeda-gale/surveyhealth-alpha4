@@ -7,7 +7,6 @@
     padding: 0;                         /* This sets padding to 0. */
     background-color: #9AB9E5;        /* This sets the background color of the whole page. */
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; /* This sets the font of the whole page to one consistent font. */
-    z-index: 0;  
 }
 
 /* This section concerns the HAMBURGER. What it does is listed next to each css style. */
@@ -134,7 +133,7 @@
     margin-left:15dvw;
 }
 
-.profiledetails{ /* BUG: the name of the patient does not resize with dvw or dvh, */
+.profiledetails{
     color:#fff;
     font-size:5dvw;
     background:none;
@@ -144,27 +143,30 @@
 }
 
 .doctor-container {
-    left:10dvw;
-    top:2dvh;
-    width:20dvw;
-    height:15dvh;
-    margin-left:10dvw;
+    position:relative;
+    left:5rem;
+    top:auto;
+    width:fit-content;
+    max-width: 25rem;
+    height:auto;
     background:#928FF6;
     background-color: #928FF6;
-    border-radius:10%;
+    border-radius:10px;
     margin-bottom:25px;
-    z-index:1;
+    padding:5px;
 }
 
 .doctor-containertwo{
-    left:10dvw;
-    top:2dvh;
-    width:20dvw;
-    margin-left:10dvw;
-    height:15dvh;
+    position:relative;
+    left:5rem;
+    top:auto;
+    width:fit-content;
+    max-width: 25rem;
+    height:auto;
     background:#928FF6;
     background-color: #928FF6;
-    border-radius:10%;
+    border-radius:10px;
+    padding: 5px;
 }
 
 .doctor-icon{
@@ -172,30 +174,55 @@
     background-color:white;
     border-radius:100%;
     border-color:#413EA8;
-    border-width:5%;
+    border-width:0.25rem;
     border-style:solid;
-    margin-top:5px;
-    margin-left:5px;
+    max-width: 10rem;
 }
+.doctor-name{
+    background:none;
+    margin-left:0.25rem;
+    top:0.5rem;
+    font-size:2rem;
+    text-decoration: underline;
+}
+
 .doctor-text{
     background:none;
-    margin-left:25%;
-    top:50%;
-    font-size:2dvw;
+    margin-left:0.25rem;
+    top:0.5rem;
+    font-size:1.25rem;
+    top:2px;
 }
 
 .careteam{
     background:none;
     width:auto;
     height:fit-content;
-    margin-left: 5%;
-    margin-top:auto;
-    font-size:1.5dvw;
+    top:0.5rem;
+    left:0.5rem;
+    font-size:1.5rem;
     text-decoration: underline;
     color:black;
     text-align: center;
     margin-bottom:5px;
 }
+
+main section section section { /* This involves the containers for the doctor information, nuthin else. ISSUE: This breaks the dropdown and layers on top of it :sob:*/
+    display:flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.doctorinfo {                   /* This is for the div involving doctor info. */
+    flex-direction: column;
+    background:none;
+    text-decoration: underline;
+}
+
+.doctorinfo a {
+    background:none;
+}
+
 /* This section concerns the section element associated to the right most display/Calendar */
 
 .calendarsection{
@@ -204,15 +231,43 @@
     top:60px;
     width:fit-content;
     margin-left: 42%;
+    display:flex;
+}
+.calendarsection a{
+    text-decoration: none;
+}
+.pagebutton {
+    background-color: #413EA8;
+    color:#fff;
+    font-size: 1.5rem;
+    text-decoration: none; 
+    text-align: center;
+    width:inherit;  
 }
 
-.pagebutton{
-    position: absolute;
-    background-color: #928FF6;
+.pagebox{
+    display:flex;
+    align-items: center;
+    padding:0.5rem;
+    width:10rem;
+    height:fit-content;
+    background-color: #413EA8;
+    position: inherit;
+    left:10dvw;
+    top:70dvh;
     border-radius: 25px;
-    width: 25%;
-    text-align: center;
-    font-size:20px;
+}
+.pagebox2{
+    display:flex;
+    align-items: center;
+    padding:0.5rem;
+    width:10rem;
+    height:fit-content;
+    background-color: #413EA8;
+    position: inherit;
+    left:37dvw;
+    top:70dvh;
+    border-radius: 25px;
 }
 
 /* DELETE ANYTHING BELOW HERE!*/
