@@ -223,7 +223,7 @@ main section section section { /* This involves the containers for the doctor in
     background:none;
 }
 
-/* This section concerns the section element associated to the right most display/Calendar */
+/* This section concerns the Calendar section, NOT the calendar itself. */
 
 .calendarsection{
     position:absolute;
@@ -254,7 +254,7 @@ main section section section { /* This involves the containers for the doctor in
     background-color: #413EA8;
     position: inherit;
     left:10dvw;
-    top:70dvh;
+    top:75dvh;
     border-radius: 25px;
 }
 .pagebox2{
@@ -266,8 +266,120 @@ main section section section { /* This involves the containers for the doctor in
     background-color: #413EA8;
     position: inherit;
     left:37dvw;
-    top:70dvh;
+    top:75dvh;
     border-radius: 25px;
 }
 
+/* This section concerns the calendar.*/
+.calendar-container {
+    position: relative;
+  background: none;
+  padding: 25px;
+  width: 35rem;
+  background-color: none;
+  left: 9dvw;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.calendar-header button {
+  background: #413EA8;
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.calendar-header button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.weekdays, .days-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 12px;
+  text-align: center;
+  background-color: none;
+}
+
+.weekdays div {
+  font-weight: bold;
+  color: #413EA8;
+  padding-bottom: 10px;
+  font-size: 24px;
+}
+
+/* Read-only circular day container */
+.day-circle {
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background-color: #928FF6;
+  border: 3px solid #413EA8;
+  color: white;
+  padding: 12% 14%; /* Percentage padding scales with circle width to keep content inside the curve */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  cursor: default;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Hover grow effect on arrived dates */
+.day-circle:not(.future):not(.empty):hover {
+  transform: scale(1.15);
+  background-color: #928FF6;
+  z-index: 2;
+}
+
+/* Greyed-out style for future dates */
+.day-circle.future {
+  background-color: #A7A7A7;
+  border-color: #505050;
+  color: #fff;
+}
+
+/* Empty placeholder slots before the 1st of the month */
+.day-circle.empty {
+  background: transparent;
+  border: none;
+}
+
+/* Highlight today's date */
+.day-circle[aria-current="date"] {
+  border-width: 3px;
+  border-color: #413EA8;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.date-number {
+  font-size: clamp(12px, 1.8vw, 16px);
+  line-height: 1;
+  margin-bottom: 4px;
+  flex-shrink: 0;
+  background: none;
+  font-weight: bold;
+}
+
+/* icons */
+.mood-icon {
+  width: 100%;
+  flex: 1;
+  height:auto;
+  display: block;
+  background: none;
+}
 /* DELETE ANYTHING BELOW HERE!*/

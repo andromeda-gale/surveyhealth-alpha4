@@ -11,11 +11,11 @@
 <body>
     <header class="header">
         <nav class="headerdiv">
-            <div class="hamburgerbox" onclick="change(this)">
+            <section class="hamburgerbox" onclick="change(this)"> <!--TODO: Fix this so that this becomes selectable. -->
                 <div class="hamline1"></div>
                 <div class="hamline2"></div>
                 <div class="hamline3"></div>
-            </div>
+            </section>
             <ul class="dropdown">
                 <li><a href="calendar-landing.html">Calendar</a>
                 <li><a href="placeholder.html">About Us</a>
@@ -67,6 +67,23 @@
                 EXPORT
             </a>
         </div>
+        <section class="calendar-container">
+            <section class="calendar-header">
+                <button type="button" id="prev-month"></button>
+                <h2 id="month-year"></h2>
+                <button type="button" id="next-month"></button>
+            </section>
+            <section class="weekdays" aria-hidden="true">
+                <div>Sun</div>
+                <div>Mon</div>
+                <div>Tue</div>
+                <div>Wed</div>
+                <div>Thu</div>
+                <div>Fri</div>
+                <div>Sat</div>
+            </section>
+            <section class="days-grid" id="days-grid"></section> <!-- The JS injects the calendar here. -->
+        </section>
     </section>
     </main>
     <footer>
