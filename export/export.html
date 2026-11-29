@@ -1,0 +1,117 @@
+<!--Mika Montemayor's work-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Choose SurveyHealth information and export a report.">
+    <title>SurveyHealth - Export</title>
+    <link rel="stylesheet" href="export-styling.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+    <script src="export-functions.js" defer></script>
+</head>
+<body>
+    <header class="headerdiv">
+        <nav class="navigation" aria-label="Main navigation">
+            <button class="hamburgerbox" type="button"
+                    aria-label="Open navigation menu" aria-expanded="false"
+                    aria-controls="site-menu" id="menu-toggle">
+                <span class="hamline1"></span>
+                <span class="hamline2"></span>
+                <span class="hamline3"></span>
+            </button>
+            <ul class="dropdown" id="site-menu">
+                <li><a href="../calendar-landing/calendar-landing.html">Calendar</a>
+                <li><a href="about.html">About Us</a>
+                <li><a href="contactus.html">Contact Us</a>
+                <li><a href="faq.html">FAQ</a>
+                <li><a href="privacy.html">Privacy</a>
+                <li><a href="../calendar-landing/calendar-landing.html">Settings</a>
+                <li><a href="index.html">Log Out</a>
+            </ul>
+        </nav>
+
+        <a class="profile-link" href="../calendar-landing/calendar-landing.html" aria-label="Open Sam Pel's profile">
+            <img src="../calendar-landing/profileimages/patientprofile.png" alt="Sam Pel profile picture">
+        </a>
+    </header>
+
+    <main class="page-layout">
+        <section class="export-panel" aria-labelledby="export-title">
+            <h1 id="export-title">Export from:</h1>
+            <div class="date-range">
+                <div class="date-field">
+                    <label for="startDate">Start date</label>
+                    <input id="startDate" name="start-date" type="date">
+                </div>
+                <span class="date-arrow" aria-hidden="true">→</span>
+                <div class="date-field">
+                    <label for="endDate">End date</label>
+                    <input id="endDate" name="end-date" type="date">
+                </div>
+            </div>
+
+            <h2 id="send-to-title">Send to:</h2>
+            <div class="consent-row">
+                <input type="checkbox" id="consent" name="hipaa-consent">
+                <label for="consent">
+                    I have signed the <a href="privacy.html">HIPAA disclosure statement</a>
+                    and consent to sharing data with the recipient listed below.
+                </label>
+            </div>
+
+            <div class="recipient-controls" id="recipient-controls" hidden>
+                <button class="add-recipient" id="addRecipient" type="button">
+                    <span aria-hidden="true">＋</span> Add Recipient
+                </button>
+                <button class="recipient" id="recipient" type="button" hidden
+                        aria-label="Remove Dr. Test Ya as report recipient">
+                    <img src="../calendar-landing/profileimages/doctorplaceholder.png" alt="">
+                    <span class="recipient-details">
+                        <strong>Dr. Test Ya</strong>
+                        <span>test.ya@surveyhealth.com</span>
+                        <span class="remove-hint">Select to remove recipient</span>
+                    </span>
+                </button>
+            </div>
+            <p class="help-text" id="recipient-help">Check the consent box to choose a recipient.</p>
+
+            <fieldset class="include-options">
+                <legend>Include:</legend>
+                <label for="include-calendar">
+                    <input type="checkbox" class="include-check" id="include-calendar" value="Mood Calendar">
+                    <span>Mood Calendar</span>
+                </label>
+                <label for="include-profile">
+                    <input type="checkbox" class="include-check" id="include-profile" value="Profile information">
+                    <span>Profile information</span>
+                </label>
+                <label for="include-comments">
+                    <input type="checkbox" class="include-check" id="include-comments" value="Comments">
+                    <span>Comments</span>
+                </label>
+            </fieldset>
+
+            <p class="status-message" id="status-message" role="status" aria-live="polite"></p>
+
+            <div class="action-buttons">
+                <button class="back-button" id="back-button" type="button">Back</button>
+                <button class="export-button" id="export-button" type="button">Export PDF</button>
+            </div>
+        </section>
+
+        <section class="preview-section" aria-labelledby="preview-title">
+            <h2 id="preview-title">Preview</h2>
+            <div class="preview-box">
+                <p class="preview-note">Preview updates as you select sections</p>
+                <iframe id="pdfPreview" title="Preview of the selected SurveyHealth report"
+                        aria-label="Report preview" sandbox="allow-same-origin"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footerdiv">
+        <p>Issues? <a href="contactus.html">Contact Us!</a></p>
+    </footer>
+</body>
+</html>
