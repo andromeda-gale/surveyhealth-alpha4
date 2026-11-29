@@ -5,7 +5,7 @@
 | **App Name** | SurveyHealth |
 | **Purpose** | Mood Tracker with Psychologist/Psychiatrist contact functionality. |
 | **Page 1 - Name & Description** | Home Page - Includes text field for email and password, acting as a log in. It has the phrase "Welcome to SurveyHealth!" At the top in large and bold, with the greek letter Psi (for psychology) just below. |
-| **Page 2 - Name & Description** | Landing Page – Calendar, profile overview, and settings. Has a drop-down menu for other pages, including FAQ, Contact Us, and Log Out. Has two buttons to link to the EXPORT and SURVEY pages. Has setting functionality for font size, high contrast, and more. |
+| **Page 2 - Name & Description** | Landing Page – Calendar, profile overview, ~~and settings.~~ Has a drop-down menu for other pages, including FAQ, Contact Us, and Log Out. Has two buttons to link to the EXPORT and SURVEY pages. ~~Has setting functionality for font size, high contrast, and more.~~ Settings could not be implemented in time.|
 | **Page 3 - Name & Description** | Survey Page – A page where users can input responses to evaluate their emotions for the day/week/month based on a series of questions, including a value range (1 to 10) and additional input fields for additional information. |
 | **Page 4 - Name & Description** |Contact Us Page – Page with a built-in format to contact our team to report issues, as well as answer questions.  |
 | **Page 5 - Name & Description** | Export page – A page that can create a file summary of data and export that summary as a pdf. This page can also send that summary to trusted individuals. The page creates a preview of the exporting file for user reference.  |
