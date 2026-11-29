@@ -278,3 +278,173 @@ footer {
     }
 
 }
+
+
+.page-main {
+    flex: 1;
+    padding: 10px 13px 20px;
+    background-color: #9AB9E5;
+}
+
+.page-main h1 {
+    text-align: center;
+    font-size: 22px;
+    line-height: 1.2;
+    margin: 0 0 10px;
+}
+
+.page-main h2 {
+    font-size: 15px;
+    line-height: 1.1;
+    font-weight: 700;
+}
+
+.page-main p {
+    font-size: 15px;
+    line-height: 1.15;
+}
+
+
+/* ABOUT US PAGE */
+
+
+.about-main {
+    padding: 10px 25px 24px;
+}
+
+.about-main h1 {
+    margin-bottom: 10px;
+}
+
+.about-section {
+    margin-bottom: 17px;
+}
+
+.about-section h2 {
+    margin-bottom: 1px;
+}
+
+.about-section p {
+    max-width: 100%;
+}
+
+.team-section {
+    margin-top: 2px;
+}
+
+.teamnames {
+    margin-top: 16px;
+}
+
+
+
+/* FAQ PAGE  */
+
+.faq-main {
+    padding: 10px 23px 25px;
+}
+
+.faq-main h1 {
+    margin-bottom: 23px;
+}
+
+.faq-list {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.faq-item {
+    width: min(100%, 287px);
+    background-color: transparent;
+}
+
+.faq-item summary {
+    position: relative;
+    display: block;
+    width: 100%;
+    padding: 0 25px 0 0;
+    background-color: #648BC1;
+    font-size: 15px;
+    line-height: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    list-style: none;
+}
+
+.faq-item summary::-webkit-details-marker {
+    display: none;
+}
+
+.faq-item summary::after {
+    content: "";
+    position: absolute;
+    right: 5px;
+    top: 2px;
+    width: 11px;
+    height: 11px;
+    border-right: 3px solid #000;
+    border-bottom: 3px solid #000;
+    transform: rotate(45deg);
+}
+
+.faq-item[open] summary::after {
+    top: 7px;
+    transform: rotate(225deg);
+}
+
+.faq-item p {
+    padding: 8px;
+    background-color: #C9DFFF;
+    font-size: 14px;
+}
+
+
+/* PRIVACY PAGE  */
+
+
+.privacy-main {
+    padding: 10px 13px 20px;
+}
+
+.privacy-main h1 {
+    margin-bottom: 10px;
+}
+
+.privacy-list {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.privacy-item {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 68px;
+    column-gap: 25px;
+    align-items: start;
+}
+
+.privacy-copy h2 {
+    margin-bottom: 1px;
+}
+
+.privacy-copy p {
+    max-width: 100%;
+}
+
+.privacy-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 27px;
+    margin-top: 0;
+    padding: 3px 8px;
+    border: 1px solid #405777;
+    background-color: #648BC1;
+    color: #000;
+    text-decoration: none;
+    font-size: 15px;
+    line-height: 1;
+}
+
