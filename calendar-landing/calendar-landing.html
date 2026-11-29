@@ -69,9 +69,9 @@
         </div>
         <section class="calendar-container">
             <section class="calendar-header">
-                <button type="button" id="prev-month"></button>
+                <button type="button" id="prev-month"><img src="assets/arrows.png" class="arrowbuttonflip"></button>
                 <h2 id="month-year"></h2>
-                <button type="button" id="next-month"></button>
+                <button type="button" id="next-month"><img src="assets/arrows.png" class="arrowbutton"></button>
             </section>
             <section class="weekdays" aria-hidden="true">
                 <div>Sun</div>
@@ -82,7 +82,7 @@
                 <div>Fri</div>
                 <div>Sat</div>
             </section>
-            <section class="days-grid" id="days-grid"></section> <!-- The JS injects the calendar here. -->
+            <section class="days-grid" id="days-grid"></section> <!-- The JS injects the calendar here. Not the best way to go about it. -->
         </section>
     </section>
     </main>

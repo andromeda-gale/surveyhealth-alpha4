@@ -23,14 +23,14 @@ document.addEventListener('DOMContentLoaded', () => {
   let currentMonth = today.getMonth();
   let currentYear = today.getFullYear();
 
-  // Map survey mood keys to your image paths and screen-reader labels
+  // Mood Assets + labels for descriptions
   const moodAssets = {
     happy: { src: 'calendaricons/smile.png', label: 'Happy' },
     neutral: { src: 'calendaricons/meh.png', label: 'Neutral' },
     sad: { src: 'calendaricons/sad.png', label: 'Sad' },
   };
 
-  // Survey responses keyed by 'YYYY-M-D'
+  // Example Survey Responses
   const surveyResponses = {
     [`${currentYear}-${currentMonth + 1}-1`]: 'happy',
     [`${currentYear}-${currentMonth + 1}-2`]: 'sad',
@@ -49,7 +49,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const firstDayIndex = new Date(year, month, 1).getDay();
     const daysInMonth = new Date(year, month + 1, 0).getDate();
 
-    // 1. Add empty decorative slots before the 1st of the month
+    // Empty slots for previous month
     for (let i = 0; i < firstDayIndex; i++) {
       const emptySlot = document.createElement('div');
       emptySlot.classList.add('day-circle', 'empty');
@@ -57,7 +57,7 @@ document.addEventListener('DOMContentLoaded', () => {
       daysGrid.appendChild(emptySlot);
     }
 
-    // 2. Generate read-only semantic date circles
+    // Actual, visible dates for the current month.
     for (let day = 1; day <= daysInMonth; day++) {
       const cellDate = new Date(year, month, day);
       const dateKey = `${year}-${month + 1}-${day}`;
@@ -88,14 +88,14 @@ document.addEventListener('DOMContentLoaded', () => {
         dayCircle.setAttribute('aria-label', `${formattedDate}, mood: ${moodDescription}`);
       }
 
-      // Date number
+      // The number of the day in the month
       const numberSpan = document.createElement('span');
       numberSpan.classList.add('date-number');
       numberSpan.setAttribute('aria-hidden', 'true');
       numberSpan.textContent = day;
       dayCircle.appendChild(numberSpan);
 
-      // Fit-width mood image (rendered only when a survey response exists)
+      // Mood icon is added if moodData exists for that day
       if (!isFuture && moodData) {
         const moodImg = document.createElement('img');
         moodImg.src = moodData.src;

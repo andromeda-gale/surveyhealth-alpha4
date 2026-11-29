@@ -319,14 +319,14 @@ main section section section { /* This involves the containers for the doctor in
   font-size: 24px;
 }
 
-/* Read-only circular day container */
+/* Read-only day container */
 .day-circle {
   aspect-ratio: 1 / 1;
   border-radius: 50%;
   background-color: #928FF6;
   border: 3px solid #413EA8;
   color: white;
-  padding: 12% 14%; /* Percentage padding scales with circle width to keep content inside the curve */
+  padding: 12% 14%;
   display: flex;
   flex-direction: column;
   justify-content: flex-start;
@@ -381,5 +381,20 @@ main section section section { /* This involves the containers for the doctor in
   height:auto;
   display: block;
   background: none;
+}
+
+.arrowbutton {
+    flex: 1;
+    height:auto;
+    width:inherit;
+    background:none;
+}
+
+.arrowbuttonflip {
+    flex: 1;
+    height:auto;
+    width:inherit;
+    background:none;
+    scale: -1 1;
 }
 /* DELETE ANYTHING BELOW HERE!*/
