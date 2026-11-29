@@ -1,0 +1,94 @@
+<!--Lindsey Bell made this-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SurveyHealth - Landing Page</title>
+    <link rel="stylesheet" href="calendar-landing-styling.css">
+    <script src="functions.js" defer></script>
+</head>
+<body>
+    <header class="header">
+        <nav class="headerdiv">
+            <section class="hamburgerbox" onclick="change(this)"> <!--TODO: Fix this so that this becomes selectable. -->
+                <div class="hamline1"></div>
+                <div class="hamline2"></div>
+                <div class="hamline3"></div>
+            </section>
+            <ul class="dropdown">
+                <li><a href="calendar-landing.html">Calendar</a>
+                <li><a href="placeholder.html">About Us</a>
+                <li><a href="placeholder.html">Contact Us</a>
+                <li><a href="placeholder.html">FAQ</a>
+                <li><a href="placeholder.html">Privacy</a>
+                <li><a href="placeholder.html">Settings</a>
+                <li><a href="placeholder.html">Log Out</a>
+            </ul>
+        </nav>  
+    </header>
+    <main>
+    <section class="profilesection">
+        <img src="profileimages/patientprofile.png" class="profileimage">
+        <section>
+            <div class="profiledetails">Sam Pel</div>
+            <p class="careteam">Your Care Team:</p>
+            <section class="doctor-container">
+                <img src="./profileimages/doctorplaceholder.png" class="doctor-icon">
+                <div class="doctorinfo">
+                    <p class="doctor-name">Dr. Test Ya</p>
+                    <div class="doctor-text">
+                        <p class="doctorinfo">Email: <a href="#">test.ya@surveyhealth.com</a></p>
+                        <p class="doctorinfo">Phone: <a href="#">(123) 456-7890</a></p>
+                    </div>
+                </div>
+            </section>
+             <section class="doctor-containertwo">
+                <img src="./profileimages/doctorplaceholder.png" class="doctor-icon">
+                <div class="doctorinfo">
+                    <p class="doctor-name">Dr. Test Ya</p>
+                    <div class="doctor-text">
+                        <p class="doctorinfo">Email: <a href="#">test.ya@surveyhealth.com</a></p>
+                        <p class="doctorinfo">Phone: <a href="#">(123) 456-7890</a></p>
+                    </div>
+                </div>
+            </section>
+        </section>
+    </section>
+    <div class="sectioner"></div>
+    <section class="calendarsection">
+        <div class="pagebox">
+            <a href="placeholder.html" class="pagebutton">
+                LOG MOOD
+            </a>
+        </div>
+        <div class="pagebox2">
+            <a href="placeholder.html" class="pagebutton">
+                EXPORT
+            </a>
+        </div>
+        <section class="calendar-container">
+            <section class="calendar-header">
+                <button type="button" id="prev-month"><img src="assets/arrows.png" class="arrowbuttonflip"></button>
+                <h2 id="month-year"></h2>
+                <button type="button" id="next-month"><img src="assets/arrows.png" class="arrowbutton"></button>
+            </section>
+            <section class="weekdays" aria-hidden="true">
+                <div>Sun</div>
+                <div>Mon</div>
+                <div>Tue</div>
+                <div>Wed</div>
+                <div>Thu</div>
+                <div>Fri</div>
+                <div>Sat</div>
+            </section>
+            <section class="days-grid" id="days-grid"></section> <!-- The JS injects the calendar here. Not the best way to go about it. -->
+        </section>
+    </section>
+    </main>
+    <footer>
+        <div class="footerdiv">
+        </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,400 @@
+/* Lindsey Bell Made This*/
+
+/* This section concerns the GLOBAL style. DO NOT CHANGE UNLESS ABSOLUTELY SURE. */
+
+* {
+    margin: 0;                          /* This sets margins to 0. */
+    padding: 0;                         /* This sets padding to 0. */
+    background-color: #9AB9E5;        /* This sets the background color of the whole page. */
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif; /* This sets the font of the whole page to one consistent font. */
+}
+
+/* This section concerns the HAMBURGER. What it does is listed next to each css style. */
+
+.hamburgerbox{                       /* This section concerns the box. */
+    display:inline-block;
+    width: 40px;
+    height: 40px;
+    margin: 4.5px;
+    cursor:pointer;
+    background-color: #928FF6;
+    border-radius: 5px;
+}
+.hamline1, .hamline2, .hamline3 {   /* This concerns the "lines" of the hamburger. MAKE SURE THERE ARE 3 <DIV></DIV> TO WORK!! */
+    width: 32px;
+    height: 6px;
+    background-color: black;
+    margin:5.5px 4px;               /* Margin is based on hamburgerbox's corner. */
+    border-radius: 10px;            /* Rounds the lines */
+    transition:0.2s;
+}
+
+.change .hamline1 {
+    transform: translate(0, 11.5px) rotate(-45deg); /* Moves hamline1 by 11.5px and rotates by -45 degrees */
+}
+
+.change .hamline2 {
+    opacity: 0;                                     /* Sets hamline2 opacity to 0% to render invisible. */
+}
+
+.change .hamline3 {
+    transform: translate(0, -11.5px) rotate(45deg); /* Moves hamline3 by -11.5px and rotates by 45 degrees */
+}
+
+.dropdown {                                     /* This section concerns the dropdown box. It is set to display:none by default, needing user interaction on the hambuger box to open.*/
+    display: none;
+    position:absolute;
+    top: 40px;
+    left:4.5px;
+    width:fit-content;
+    background-color: #928FF6;
+    height: fit-content;
+    border-radius: 0px 15px 15px 15px;
+    z-index: 2;
+}
+
+.dropdown.open {
+    position: absolute;
+    display:block;
+    z-index: 2;
+}
+
+.dropdown li {
+    position: relative;
+    background-color: inherit;
+    padding:10px;
+    margin: 5px;
+    text-transform: uppercase;
+    transform: 0.5s;
+    width:fit-content;
+    border-radius: 25px;
+    z-index: 2;
+    list-style: none;
+}
+
+.dropdown li:hover{
+    position: relative;
+    background:teal;
+    background-color: #413EA8;
+    z-index: 2;
+}
+
+.dropdown a {
+    position: relative;
+    font-size:large;
+    color:white;
+    background-color: inherit;
+    z-index: 2;
+}
+
+
+/* This section concerns the HEADER and FOOTER elements. */
+
+.headerdiv, .footerdiv {
+    position:fixed;
+    width:100dvw;                     /* This sets width to 100% device width. */
+    height:7%;                    /* This makes the large blue header visible across all devices.*/
+    background-color: #413EA8;    /* This sets the color of the header box. */
+    z-index: 0;
+}
+
+.footerdiv {
+    left:0;                         /* Puts the .footerdiv logic above down below. */
+    bottom:0;
+}
+
+/* This section concerns the divisor in the center. */
+.sectioner {
+    width: 2dvw;
+    height:100dvh;                  
+    background-color: #413EA8;
+    position:fixed;
+    left:40%;
+    top:0px;
+    bottom:0;
+    z-index: 0;
+}
+/* This section concerns the PROFILE element. */
+.profilesection{
+    background:#9AB9E5;
+    top:25px;
+    width:40dvw;
+    height:100dvh;
+
+}
+.profileimage{
+    width:10dvw;
+    background-color: #fff;
+    border-radius: 100%;
+    border-color: #413EA8;
+    border-width: 5px;
+    border-style:solid;
+    margin-top:10dvh;
+    margin-left:15dvw;
+}
+
+.profiledetails{
+    color:#fff;
+    font-size:5dvw;
+    background:none;
+    margin-left: 13.5dvw;
+    top:auto;
+    margin-bottom:15px;
+}
+
+.doctor-container {
+    position:relative;
+    left:5rem;
+    top:auto;
+    width:fit-content;
+    max-width: 25rem;
+    height:auto;
+    background:#928FF6;
+    background-color: #928FF6;
+    border-radius:10px;
+    margin-bottom:25px;
+    padding:5px;
+}
+
+.doctor-containertwo{
+    position:relative;
+    left:5rem;
+    top:auto;
+    width:fit-content;
+    max-width: 25rem;
+    height:auto;
+    background:#928FF6;
+    background-color: #928FF6;
+    border-radius:10px;
+    padding: 5px;
+}
+
+.doctor-icon{
+    width:25%;
+    background-color:white;
+    border-radius:100%;
+    border-color:#413EA8;
+    border-width:0.25rem;
+    border-style:solid;
+    max-width: 10rem;
+}
+.doctor-name{
+    background:none;
+    margin-left:0.25rem;
+    top:0.5rem;
+    font-size:2rem;
+    text-decoration: underline;
+}
+
+.doctor-text{
+    background:none;
+    margin-left:0.25rem;
+    top:0.5rem;
+    font-size:1.25rem;
+    top:2px;
+}
+
+.careteam{
+    background:none;
+    width:auto;
+    height:fit-content;
+    top:0.5rem;
+    left:0.5rem;
+    font-size:1.5rem;
+    text-decoration: underline;
+    color:black;
+    text-align: center;
+    margin-bottom:5px;
+}
+
+main section section section { /* This involves the containers for the doctor information, nuthin else. ISSUE: This breaks the dropdown and layers on top of it :sob:*/
+    display:flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.doctorinfo {                   /* This is for the div involving doctor info. */
+    flex-direction: column;
+    background:none;
+    text-decoration: underline;
+}
+
+.doctorinfo a {
+    background:none;
+}
+
+/* This section concerns the Calendar section, NOT the calendar itself. */
+
+.calendarsection{
+    position:absolute;
+    background:#9AB9E5;
+    top:60px;
+    width:fit-content;
+    margin-left: 42%;
+    display:flex;
+}
+.calendarsection a{
+    text-decoration: none;
+}
+.pagebutton {
+    background-color: #413EA8;
+    color:#fff;
+    font-size: 1.5rem;
+    text-decoration: none; 
+    text-align: center;
+    width:inherit;  
+}
+
+.pagebox{
+    display:flex;
+    align-items: center;
+    padding:0.5rem;
+    width:10rem;
+    height:fit-content;
+    background-color: #413EA8;
+    position: inherit;
+    left:10dvw;
+    top:75dvh;
+    border-radius: 25px;
+}
+.pagebox2{
+    display:flex;
+    align-items: center;
+    padding:0.5rem;
+    width:10rem;
+    height:fit-content;
+    background-color: #413EA8;
+    position: inherit;
+    left:37dvw;
+    top:75dvh;
+    border-radius: 25px;
+}
+
+/* This section concerns the calendar.*/
+.calendar-container {
+    position: relative;
+  background: none;
+  padding: 25px;
+  width: 35rem;
+  background-color: none;
+  left: 9dvw;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.calendar-header button {
+  background: #413EA8;
+  color: black;
+  font-weight: bold;
+  border: none;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.calendar-header button:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+.weekdays, .days-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 12px;
+  text-align: center;
+  background-color: none;
+}
+
+.weekdays div {
+  font-weight: bold;
+  color: #413EA8;
+  padding-bottom: 10px;
+  font-size: 24px;
+}
+
+/* Read-only day container */
+.day-circle {
+  aspect-ratio: 1 / 1;
+  border-radius: 50%;
+  background-color: #928FF6;
+  border: 3px solid #413EA8;
+  color: white;
+  padding: 12% 14%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  cursor: default;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+/* Hover grow effect on arrived dates */
+.day-circle:not(.future):not(.empty):hover {
+  transform: scale(1.15);
+  background-color: #928FF6;
+  z-index: 2;
+}
+
+/* Greyed-out style for future dates */
+.day-circle.future {
+  background-color: #A7A7A7;
+  border-color: #505050;
+  color: #fff;
+}
+
+/* Empty placeholder slots before the 1st of the month */
+.day-circle.empty {
+  background: transparent;
+  border: none;
+}
+
+/* Highlight today's date */
+.day-circle[aria-current="date"] {
+  border-width: 3px;
+  border-color: #413EA8;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.date-number {
+  font-size: clamp(12px, 1.8vw, 16px);
+  line-height: 1;
+  margin-bottom: 4px;
+  flex-shrink: 0;
+  background: none;
+  font-weight: bold;
+}
+
+/* icons */
+.mood-icon {
+  width: 100%;
+  flex: 1;
+  height:auto;
+  display: block;
+  background: none;
+}
+
+.arrowbutton {
+    flex: 1;
+    height:auto;
+    width:inherit;
+    background:none;
+}
+
+.arrowbuttonflip {
+    flex: 1;
+    height:auto;
+    width:inherit;
+    background:none;
+    scale: -1 1;
+}
+/* DELETE ANYTHING BELOW HERE!*/
