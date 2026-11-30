@@ -300,7 +300,7 @@ document.getElementById("startDate").addEventListener("change", updatePreview);
 document.getElementById("endDate").addEventListener("change", updatePreview);
 document.getElementById("export-button").addEventListener("click", exportPdf);
 document.getElementById("back-button").addEventListener("click", function () {
-    window.location.href = "../Landing/calendar-landing.html";
+    window.location.href = "../calendar-landing/calendar-landing.html";
 });
 
 updateRecipientControls();
